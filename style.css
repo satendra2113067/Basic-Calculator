@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* Basic body styling */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; /* Light gray background */
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+/* Main calculator container */
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background-color: #ffffff;
+    border-radius: 1.5rem; /* 24px */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    padding: 1.5rem; /* 24px */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* 24px */
+}
+
+/* Display screen styling */
+.calculator-display {
+    background-color: #e5e7eb; /* Gray-200 */
+    border-radius: 0.5rem; /* 8px */
+    padding: 1rem; /* 16px */
+}
+
+.display-input {
+    font-family: 'Orbitron', sans-serif;
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    text-align: right;
+    font-size: 2.5rem; /* 40px */
+    color: #1f2937; /* Gray-800 */
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Grid for calculator buttons */
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem; /* 16px */
+}
+
+/* General button styling */
+.key {
+    border: none;
+    border-radius: 0.75rem; /* 12px */
+    padding: 1.25rem 0; /* 20px */
+    font-size: 1.5rem; /* 24px */
+    font-weight: bold;
+    color: #1f2937; /* Gray-800 */
+    background-color: #d1d5db; /* Gray-300 */
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    user-select: none; /* Prevent text selection */
+}
+
+.key:hover {
+    background-color: #9ca3af; /* Gray-400 */
+}
+
+.key:active {
+    transform: scale(0.95);
+}
+
+/* Specific styles for operator buttons */
+.key-operator {
+    background-color: #6366f1; /* Indigo-500 */
+    color: white;
+}
+
+.key-operator:hover {
+    background-color: #4f46e5; /* Indigo-600 */
+}
+
+/* Specific styles for the clear button */
+.key-clear {
+    background-color: #111827; /* black-500 */
+    color: white;
+}
+
+.key-clear:hover {
+    background-color:#111827 ; /* Red-600 */
+}
+
+/* Specific styles for the equals button */
+.key-equals {
+    background-color: #22c55e; /* Green-500 */
+    color: white;
+}
+
+.key-equals:hover {
+    background-color: #16a34a; /* Green-600 */
+}
+
+/* Grid span utilities */
+.col-span-2 {
+    grid-column: span 2;
+}
+
+.row-span-2 {
+    grid-row: span 2;
+}
